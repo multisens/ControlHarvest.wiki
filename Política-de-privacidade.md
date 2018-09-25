@@ -2,7 +2,7 @@ Entendemos que a privacidade do usuário deve ser protegida e, apesar de nosso a
 
 Informações que coletamos e como usamos
 
-Nosso aplicativo tem fins educacionais e foi desenvolvido sob a coordenação do departamento de pesquisa da EIC (Escola de Informática e Computação – eic.cefet-rj.br) do CEFET-RJ (www.cefet-rj.br). Coletamos as seguintes informações do aplicativo para fins de pesquisa estatística:
+Nosso aplicativo tem fins educacionais e foi desenvolvido sob a coordenação do departamento de pesquisa da EIC (Escola de Informática e Computação – http://eic.cefet-rj.br) do CEFET-RJ (www.cefet-rj.br). Coletamos as seguintes informações do aplicativo para fins de pesquisa estatística:
 
 Nome do aplicativo
 Versão do aplicativo
