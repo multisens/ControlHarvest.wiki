@@ -1,1 +1,3 @@
-Welcome to the ControlHarvest wiki!
+ControlHarvest é um jogo que utiliza de um cenário simplificado de gestão de uma fazenda agrícola. Gerencie sua plantação e combata as pragas (insetos e doenças) usando Controle Biológico. Com o controle biológico o controle das pragas é feito usando outros seres vivos. Mas fique atento, estudos devem ser conduzidos antes dessa prática de forma a diminuir possíveis efeitos colaterais.
+
+Com esses conceitos em mente, desenvolvemos um jogo educativo que explore aspectos da ecologia das populações, as funções do controle biológico e a especificidade de algumas relações ecológicas.
