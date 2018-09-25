@@ -4,17 +4,18 @@ Informações que coletamos e como usamos
 
 Nosso aplicativo tem fins educacionais e foi desenvolvido sob a coordenação do departamento de pesquisa da EIC (Escola de Informática e Computação – http://eic.cefet-rj.br) do CEFET-RJ (www.cefet-rj.br). Coletamos as seguintes informações do aplicativo para fins de pesquisa estatística:
 
-Nome do aplicativo
-Versão do aplicativo
-Data/Hora de uso do aplicativo
-Nome do Jogador (informado na tela inicial do jogo)
-Tempo de duração do jogo
-Pontuação obtida no jogo (informada no contador de moedas do jogador)
-Quantidade de plantas plantadas
-Quantidade de plantas colhidas
-Quantidade de predadores comprados
-Quantidade de predadores coletados
-Informação sobre a população de pragas e predadores (informado no gráfico populacional)
+* Nome do aplicativo
+* Versão do aplicativo
+* Data/Hora de uso do aplicativo
+* Nome do Jogador (informado na tela inicial do jogo)
+* Tempo de duração do jogo
+* Pontuação obtida no jogo (informada no contador de moedas do jogador)
+* Quantidade de plantas plantadas
+* Quantidade de plantas colhidas
+* Quantidade de predadores comprados
+* Quantidade de predadores coletados
+* Informação sobre a população de pragas e predadores (informado no gráfico populacional)
+
 As informações são coletadas e transmitidas automaticamente ao final de cada jogo, quando o usuário sai da tela principal do jogo.
 
 Utilizamos essas informações para fins de pesquisa de uso do aplicativo e também eventuais melhorias de funcionalidades do aplicativo.
